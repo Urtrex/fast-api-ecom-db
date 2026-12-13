@@ -6,3 +6,14 @@
 *.iml
 out
 gen
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Test and coverage artefacts
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
