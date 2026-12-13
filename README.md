@@ -17,3 +17,18 @@ pip install -r requirements.txt
 podman compose up -d --wait db
 uvicorn main:app --reload
 ```
+
+## Tests
+
+De tests gebruiken een eigen in-memory SQLite-database, dus de app of de
+PostgreSQL-container hoeft niet te draaien.
+
+```bash
+pip install -r requirements-dev.txt
+
+python -m pytest -v                              # alle tests
+python -m pytest -v --cov=app                    # met coverage
+python -m pytest -v --cov=app --cov-report=term-missing   # welke regels missen
+```
+
+Achtergrond en uitleg per test: [docs/unit-tests.md](docs/unit-tests.md).
